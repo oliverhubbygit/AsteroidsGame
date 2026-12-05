@@ -14,6 +14,6 @@ class Star
   {
     fill(255);
     noStroke();
-    ellipse((float)x, (float)y, 3, 3);
+    ellipse((float)x, (float)y, (int)(Math.random()*3)+3, (int)(Math.random()*3)+3);
   }
 }
