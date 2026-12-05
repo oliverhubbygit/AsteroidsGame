@@ -49,6 +49,10 @@ class Asteroid extends Floater
   public double getmyCenterX() {
     return(myCenterX);
   }
+  public String setmytype(){
+    type = "Rainbow";
+    return(type);
+  }
   public double getmyCenterY() {
     return(myCenterY);
   }
